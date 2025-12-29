@@ -1,0 +1,28 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev --port 1234 --host 0.0.0.0",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "devDependencies": {
+    "@nuxtjs/robots": "^3.0.0",
+    "@splidejs/vue-splide": "^0.6.12",
+    "@tailwindcss/forms": "^0.5.3",
+    "@tailwindcss/typography": "^0.5.8",
+    "@types/node": "^20.2.3",
+    "@vueuse/core": "^10.7.2",
+    "@vueuse/nuxt": "^10.7.2",
+    "animate.css": "^4.1.1",
+    "autoprefixer": "^10.4.13",
+    "boxicons": "^2.1.4",
+    "consola": "^3.1.0",
+    "get-youtube-id": "^1.0.1",
+    "nuxt": "3.5.0",
+    "postcss": "^8.4.20",
+    "tailwindcss": "^3.2.4",
+    "tailwindcss-animation-delay": "^1.2.0"
+  }
+}
